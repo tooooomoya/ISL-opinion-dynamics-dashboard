@@ -1,0 +1,35 @@
+[
+  {
+    "label": "HK-shuffled",
+    "dead_after": 139,
+    "fit_mode": "raw",
+    "representative_seed": 730000,
+    "runs": [
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/5a5ef0215cde8283/run_730000_id-5a5ef0215cde8283",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/9e916e37858c0a87/run_730001_id-9e916e37858c0a87",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/0eb3f027031dab18/run_730002_id-0eb3f027031dab18"
+    ]
+  },
+  {
+    "label": "Random (ER)",
+    "dead_after": 34,
+    "fit_mode": "raw",
+    "representative_seed": 730000,
+    "runs": [
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/ee67ebfbb264dac0/run_730000_id-ee67ebfbb264dac0",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/05c67290e4741be1/run_730001_id-05c67290e4741be1",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/2521ae17719c1b97/run_730002_id-2521ae17719c1b97"
+    ]
+  },
+  {
+    "label": "DC-SBM",
+    "dead_after": 25,
+    "fit_mode": "raw",
+    "representative_seed": 730000,
+    "runs": [
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/88083c5aba8c935a/run_730000_id-88083c5aba8c935a",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/a81055602624b599/run_730001_id-a81055602624b599",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/mobo_low_cost_20261102/runs/cdb7fd21570ee00a/run_730002_id-cdb7fd21570ee00a"
+    ]
+  }
+]

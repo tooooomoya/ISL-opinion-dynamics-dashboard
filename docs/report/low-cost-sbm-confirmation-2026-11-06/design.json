@@ -1,0 +1,66 @@
+{
+  "network": "dcsbm",
+  "source": "results/mobo_low_cost_20261102",
+  "source_point_index": 2,
+  "params": {
+    "beta_h": 9.88816277165866,
+    "like_max_dist": 1.2457235339260406,
+    "q_eta": 0.11139884670320704,
+    "q_tau": 0.02,
+    "q_eps": 0.0113257374898971,
+    "q_init": 16.038978576487978,
+    "rec_fraction": 0.95,
+    "cost_post": 1.874995119283563,
+    "cost_reshare": 0.11970912592021,
+    "cost_rewire": 0.35221221073781417,
+    "recog_mix": 0.595516890739262,
+    "recog_lambda": 1.652441040782481,
+    "dead_after": 25,
+    "access_prob": 0.09547434244648446,
+    "feed_capacity": 35,
+    "fy_beta": 0.0,
+    "start_deg": 9,
+    "feed_u": 0.9360943715579891,
+    "feed_v": 0.0
+  },
+  "selection_seed_ids": [
+    730000,
+    730001,
+    730002
+  ],
+  "seeds": [
+    740000,
+    740001,
+    740002,
+    740003,
+    740004,
+    740005,
+    740006,
+    740007,
+    740008,
+    740009
+  ],
+  "jobs": 10,
+  "workers": 10,
+  "steps": 20000,
+  "measurement_window_steps": 10000,
+  "init_dist": "uniform",
+  "fit_mode": "raw",
+  "selection": "User chose promising W/Q tradeoff; not a scalar optimum",
+  "objectives": [
+    "symmetric full-W activity ratios",
+    "mean within-bin activity Gini",
+    "root repost Q"
+  ],
+  "diagnostic_only": [
+    "repost fraction",
+    "rewiring share",
+    "network snapshots",
+    "degree distribution"
+  ],
+  "further_search_scheduled": false,
+  "code_sha256": {
+    "calibration_metrics.py": "a04578df9edd16d728910cd5c4cf0047d335e0aabc81d058e7c506627e45dbc3",
+    "mobo_sobol_explore.py": "bf25427c957497229b3e7fcfcfab4a4a5a9f635f18a57ce9b8fd7f94b804fcf4"
+  }
+}

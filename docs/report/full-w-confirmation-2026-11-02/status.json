@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "successful": 30,
+  "failed": 0,
+  "valid_runs": 30,
+  "planned": 30,
+  "seeds_per_condition": 10
+}

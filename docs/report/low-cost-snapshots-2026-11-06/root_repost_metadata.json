@@ -1,0 +1,44 @@
+{
+  "hkshuf": {
+    "seed": 730000,
+    "point_index": 4,
+    "q": 0.3809160124530866,
+    "nodes": 1000,
+    "directed_pairs": 64298,
+    "events": 89585,
+    "filtering": "largest weak component matching Q; no edge cutoff",
+    "layout": "weighted undirected projection; arrows omitted",
+    "window_steps": [
+      10000,
+      20000
+    ]
+  },
+  "random": {
+    "seed": 730000,
+    "point_index": 2,
+    "q": 0.4048552028160045,
+    "nodes": 1000,
+    "directed_pairs": 10491,
+    "events": 93320,
+    "filtering": "largest weak component matching Q; no edge cutoff",
+    "layout": "weighted undirected projection; arrows omitted",
+    "window_steps": [
+      10000,
+      20000
+    ]
+  },
+  "dcsbm": {
+    "seed": 730000,
+    "point_index": 2,
+    "q": 0.445669145156978,
+    "nodes": 999,
+    "directed_pairs": 6962,
+    "events": 67274,
+    "filtering": "largest weak component matching Q; no edge cutoff",
+    "layout": "weighted undirected projection; arrows omitted",
+    "window_steps": [
+      10000,
+      20000
+    ]
+  }
+}

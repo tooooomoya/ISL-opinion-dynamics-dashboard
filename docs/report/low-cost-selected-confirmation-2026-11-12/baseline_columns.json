@@ -1,0 +1,38 @@
+[
+  {
+    "label": "DC-SBM \u00b7 point 2",
+    "dead_after": 25,
+    "fit_mode": "raw",
+    "representative_seed": 740000,
+    "runs": [
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/8bb37e42e19f35e8/run_740000_id-8bb37e42e19f35e8",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/227d018e586bcf38/run_740001_id-227d018e586bcf38",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/4ec5305bbf412f5a/run_740002_id-4ec5305bbf412f5a",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/10333c2728410aac/run_740003_id-10333c2728410aac",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/3fed071f5a8f1f0f/run_740004_id-3fed071f5a8f1f0f",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/4eb0450aae551a67/run_740005_id-4eb0450aae551a67",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/17dfa7ac7623f5c4/run_740006_id-17dfa7ac7623f5c4",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/6176775265aa8e48/run_740007_id-6176775265aa8e48",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/ce1933cf4b65b752/run_740008_id-ce1933cf4b65b752",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_sbm_confirmation_20261106/runs/d9f9e45978da1a51/run_740009_id-d9f9e45978da1a51"
+    ]
+  },
+  {
+    "label": "HK-shuffled \u00b7 point 4",
+    "dead_after": 139,
+    "fit_mode": "raw",
+    "representative_seed": 740000,
+    "runs": [
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/c4b4b7b211f30a0d/run_740000_id-c4b4b7b211f30a0d",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/c14b6d2bd237dac7/run_740001_id-c14b6d2bd237dac7",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/62a64b2f646f7f42/run_740002_id-62a64b2f646f7f42",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/f99ea230aded4a89/run_740003_id-f99ea230aded4a89",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/4fea4f6c8d8be02d/run_740004_id-4fea4f6c8d8be02d",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/52843baae436de6f/run_740005_id-52843baae436de6f",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/eac943b404501ef3/run_740006_id-eac943b404501ef3",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/78e22a4d57b46d4b/run_740007_id-78e22a4d57b46d4b",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/9e59335585b2b651/run_740008_id-9e59335585b2b651",
+      "/Users/tomoyatakeda/Documents/polarized-vocal-minority-model/results/low_cost_all_confirmation_20261110/runs/af0b76dd9c36f1f0/run_740009_id-af0b76dd9c36f1f0"
+    ]
+  }
+]

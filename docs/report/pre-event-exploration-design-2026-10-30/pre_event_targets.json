@@ -1,0 +1,120 @@
+{
+  "window_start": "2020-01-01",
+  "window_end_exclusive": "2021-01-08",
+  "days": 373,
+  "accounts": 762,
+  "populations": [
+    160,
+    130,
+    85,
+    207,
+    46,
+    71,
+    63
+  ],
+  "means_daily": [
+    4.202697721179625,
+    3.162817075685709,
+    2.08787257530358,
+    2.2945046690238438,
+    1.1333488751602752,
+    1.6493599667711363,
+    3.7796927528831024
+  ],
+  "folded_neutral_ratios": [
+    1.739458320095442,
+    1.0486309109373266,
+    0.7019426663085123,
+    1.0
+  ],
+  "symmetric_seven_bin_ratios": [
+    1.739458320095442,
+    1.0486309109373266,
+    0.7019426663085123,
+    1.0,
+    0.7019426663085123,
+    1.0486309109373266,
+    1.739458320095442
+  ],
+  "within_bin_ginis": [
+    0.657742123739619,
+    0.7115541355589612,
+    0.6927125506072873,
+    0.6720531805903673,
+    0.6077320025578075,
+    0.7377727905896923,
+    0.7149896606206632
+  ],
+  "mean_within_bin_gini": 0.684936634894914,
+  "events": "Supplied collected records; original/repost/reply collection filters unresolved",
+  "source_hashes": {
+    "counts.parquet": "df1f75507e560279f8268cfadf559faa7fa79b8422916cbe58c5a56a9095f035",
+    "libcon.csv": "3686dfb20389e8783bd8d9d2df22cd1d1d8fe19b9f2d456ed7b291a82e173c1c"
+  },
+  "w_profile_uncertainty": {
+    "bins": [
+      "extreme",
+      "partisan",
+      "slight",
+      "neutral"
+    ],
+    "ratios": [
+      1.739458320095442,
+      1.0486309109373266,
+      0.7019426663085123,
+      1.0
+    ],
+    "log_ratios": [
+      0.5535737544693544,
+      0.04748541901413892,
+      -0.3539035502168553
+    ],
+    "log_ratio_sd_floored": [
+      0.16197763384335334,
+      0.17434146639733764,
+      0.16885660032565078
+    ],
+    "bootstrap_log_ratio_covariance": [
+      [
+        0.026236753865491486,
+        0.010741099640663951,
+        0.010559056250009283
+      ],
+      [
+        0.010741099640663951,
+        0.030394946905574035,
+        0.010530756923813544
+      ],
+      [
+        0.010559056250009283,
+        0.010530756923813544,
+        0.028512551473536568
+      ]
+    ],
+    "ratio_bootstrap_95": [
+      [
+        1.2556443118372895,
+        0.7377895824596462,
+        0.5036105928748382,
+        1.0
+      ],
+      [
+        2.3648230850804146,
+        1.4706426964076529,
+        0.9737949007125999,
+        1.0
+      ]
+    ],
+    "note": "Equal-side mean of per-person rates / neutral; three nontrivial log ratios. Shared neutral denominator induces covariance. Engineering loss, not a likelihood."
+  },
+  "repost_q": 0.4783239903469115,
+  "objectives": [
+    "combined activity W profile",
+    "combined activity mean within-bin Gini",
+    "root-repost Q"
+  ],
+  "gini_engineering_tolerance_primary": 0.05,
+  "gini_tolerance_sensitivity": 0.1,
+  "q_engineering_tolerance": 0.05,
+  "caution": "Gini tolerances are proposed engineering choices, not empirical bootstrap SDs or a likelihood. Q uses a separate 2010 network, not the survey panel."
+}

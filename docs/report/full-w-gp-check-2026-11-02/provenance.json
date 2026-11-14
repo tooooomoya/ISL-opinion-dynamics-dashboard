@@ -1,0 +1,23 @@
+{
+  "sha256": {
+    "scripts/check_full_w_gp.py": "60cb3438b3e23278c87417eafbf9c9842a57a4d4f1ee19828bf6360e31d7b88c",
+    "scripts/mobo_dataset.py": "b5d24be09075879ea0f1269b93a089c6fa1673727d177e804b488954f8669981",
+    "scripts/mobo_sobol_explore.py": "bf25427c957497229b3e7fcfcfab4a4a5a9f635f18a57ce9b8fd7f94b804fcf4",
+    "scripts/calibration_metrics.py": "a04578df9edd16d728910cd5c4cf0047d335e0aabc81d058e7c506627e45dbc3",
+    "results/mobo_sobol_20261030/targets.json": "bce3cfbc1fcc3624f89eb9d4aa9f14f663d288d08ef2f253b19c0b17bf872e3e"
+  },
+  "versions": {
+    "torch": "2.2.2",
+    "botorch": "0.17.2",
+    "gpytorch": "1.15.2",
+    "pyro-ppl": "1.9.2"
+  },
+  "fold_seed": 0,
+  "torch_seed_by_fold": "100 + fold_index",
+  "nuts_warmup": 128,
+  "nuts_samples": 128,
+  "nuts_thinning": 8,
+  "cv": "5 folds, setting-level, separate networks; identical folds across GP variants",
+  "response": "mean across seeds of log(full W ratio loss), matching the earlier CV",
+  "noise": "learned scalar likelihood noise; explicit seed-mean variances not supplied"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "running",
+  "planned": 175,
+  "successful": 69,
+  "reused": 20,
+  "new_successful": 49,
+  "pending": 106,
+  "failed": 0,
+  "updated": 1794624102.342941
+}

@@ -1,0 +1,15 @@
+{
+  "checked_jobs": 2304,
+  "max_loss_reconstruction_error": 0.0,
+  "target_seven_ratios": [
+    1.739458320095442,
+    1.0486309109373266,
+    0.7019426663085123,
+    1.0,
+    0.7019426663085123,
+    1.0486309109373266,
+    1.739458320095442
+  ],
+  "definition": "mean squared standardized error of three mirror-averaged log ratios to neutral",
+  "smoothing": "0.5 event per original bin before per-person rates; negligible at high counts, not exactly scale invariant at very low counts"
+}

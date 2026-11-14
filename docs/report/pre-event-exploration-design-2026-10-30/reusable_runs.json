@@ -1,0 +1,632 @@
+[
+  {
+    "network": "hkshuf",
+    "label": "anchor_w_q_best",
+    "existing_seeds": 5,
+    "job_keys": [
+      "bbc3a8513ad54026",
+      "c002ffdc3baaaa9c",
+      "a5477ab3e8a5d162",
+      "0d735dcd187b067e",
+      "c49653f5ba7f0258"
+    ]
+  },
+  {
+    "network": "hkshuf",
+    "label": "anchor_recognition_heavy",
+    "existing_seeds": 5,
+    "job_keys": [
+      "abf4cfa33644c44c",
+      "6197243475bb5a7e",
+      "8cde7e8648c82fb9",
+      "812df07156b07793",
+      "922546d5c2dbe322"
+    ]
+  },
+  {
+    "network": "hkshuf",
+    "label": "anchor_gini_matching",
+    "existing_seeds": 5,
+    "job_keys": [
+      "108943e7b9f0e947",
+      "7a0de7b779892e30",
+      "096b24653a5299e5",
+      "f8e29aa803c2bf7f",
+      "6bc6b03aba2df4a4"
+    ]
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_w_q_best_recognition_heavy_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_w_q_best_recognition_heavy_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_w_q_best_recognition_heavy_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_w_q_best_gini_matching_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_w_q_best_gini_matching_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_w_q_best_gini_matching_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_recognition_heavy_gini_matching_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_recognition_heavy_gini_matching_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "bridge_recognition_heavy_gini_matching_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.35_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.35_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.35_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.65_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.65_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.65_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.9_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.9_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "rec_0.9_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_3_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_3_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_3_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_6_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_6_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_6_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_9_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_9_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "beta_9_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "cost_post_half",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "hkshuf",
+    "label": "cost_reshare_half",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "anchor_w_q_best",
+    "existing_seeds": 5,
+    "job_keys": [
+      "7784817b4c39579f",
+      "2975c0469d9e7bb9",
+      "0203bc11e7cda7c8",
+      "757170dea8cef792",
+      "5867d2f8e2021f46"
+    ]
+  },
+  {
+    "network": "random",
+    "label": "anchor_recognition_heavy",
+    "existing_seeds": 5,
+    "job_keys": [
+      "cf4afcbd3db8adfa",
+      "27a8dc6d62c981a6",
+      "a3c96bf4c65c08b5",
+      "9599ca794dfb2e1a",
+      "fae2b6c2884fb1ef"
+    ]
+  },
+  {
+    "network": "random",
+    "label": "anchor_gini_matching",
+    "existing_seeds": 5,
+    "job_keys": [
+      "cff0b053caf10294",
+      "4e0e7bb76b7ef371",
+      "bff4ed15f5a7101d",
+      "d121c0b7dbee8828",
+      "d40016863d3a285f"
+    ]
+  },
+  {
+    "network": "random",
+    "label": "bridge_w_q_best_recognition_heavy_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "bridge_w_q_best_recognition_heavy_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "bridge_w_q_best_recognition_heavy_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "bridge_w_q_best_gini_matching_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "bridge_w_q_best_gini_matching_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "bridge_w_q_best_gini_matching_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "bridge_recognition_heavy_gini_matching_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "bridge_recognition_heavy_gini_matching_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "bridge_recognition_heavy_gini_matching_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.35_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.35_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.35_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.65_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.65_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.65_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.9_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.9_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "rec_0.9_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_3_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_3_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_3_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_6_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_6_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_6_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_9_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_9_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "beta_9_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "cost_post_half",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "random",
+    "label": "cost_reshare_half",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "anchor_w_q_best",
+    "existing_seeds": 5,
+    "job_keys": [
+      "a081411d10e5d565",
+      "778b6cb52c9b16f4",
+      "da476e26c6fed666",
+      "74f8f92ee67b9f74",
+      "ae14d714df2da944"
+    ]
+  },
+  {
+    "network": "dcsbm",
+    "label": "anchor_recognition_heavy",
+    "existing_seeds": 5,
+    "job_keys": [
+      "3ff396d34c0f09fa",
+      "c442c65f569c73ce",
+      "af47d0965722129b",
+      "569034b974657cba",
+      "1709f58b87e68d66"
+    ]
+  },
+  {
+    "network": "dcsbm",
+    "label": "anchor_gini_matching",
+    "existing_seeds": 5,
+    "job_keys": [
+      "c893ab4472376321",
+      "ecbcebe182e6c2f4",
+      "8dd7c9a890f54c29",
+      "cf269cfc848884e1",
+      "7317c8ca95fd7750"
+    ]
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_w_q_best_recognition_heavy_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_w_q_best_recognition_heavy_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_w_q_best_recognition_heavy_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_w_q_best_gini_matching_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_w_q_best_gini_matching_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_w_q_best_gini_matching_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_recognition_heavy_gini_matching_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_recognition_heavy_gini_matching_0.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "bridge_recognition_heavy_gini_matching_0.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.35_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.35_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.35_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.65_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.65_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.65_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.9_eps_0.005",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.9_eps_0.03",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "rec_0.9_eps_0.1",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_3_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_3_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_3_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_6_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_6_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_6_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_9_rewirecost_0.25",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_9_rewirecost_1.5",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "beta_9_rewirecost_3.75",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "cost_post_half",
+    "existing_seeds": 0,
+    "job_keys": []
+  },
+  {
+    "network": "dcsbm",
+    "label": "cost_reshare_half",
+    "existing_seeds": 0,
+    "job_keys": []
+  }
+]

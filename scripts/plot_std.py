@@ -23,9 +23,11 @@ CLASS_LABELS = ["−1…−0.6", "−0.6…−0.2", "−0.2…0.2", "0.2…0.6",
 CLASS_COL = ["#2c5aa0", "#8fb4e3", "#bdbdbd", "#f0a38a", "#c0392b"]
 CONV = 5000
 CFGNAME = "standing config, REWIRING OFF," if PFX.startswith("norewire") else "standing config"
-# Optional override (calibration candidates as columns): PLOT_COLS = json file [{"label":..., "dead_after":...} x3] for the 3 column slots; PLOT_TITLE = figure title.
+# Optional override: PLOT_COLS supplies two or three calibration conditions; PLOT_TITLE supplies the figure title.
 COLS = json.load(open(os.environ["PLOT_COLS"])) if os.environ.get("PLOT_COLS") else None
 if COLS: FEEDS = [(f, c["label"]) for (f, _), c in zip(FEEDS, COLS)]
+assert 2 <= len(FEEDS) <= 3
+NCOLS = len(FEEDS)
 EXPLICIT_RUNS = bool(COLS and all("runs" in c for c in COLS))
 COLUMN_META = dict(zip([f for f, _ in FEEDS], COLS or []))
 DEAD = 50   # dead_after of the standing config (since 2026-10-27; 200 before): a post with no reaction lives DEAD + 1 steps
@@ -126,8 +128,12 @@ D = {f: load(f) for f, _ in FEEDS}
 NSEED = len(D["chrono"])
 fig = plt.figure(figsize=(16, 76))
 ATTALL = {}
-gs = GridSpec(20, 3, figure=fig, height_ratios=[1.15, 1, 1, 1, 1.15, 1.15, 1.9, 1.25, 1.25, 1.25, 1.25, 1.45, 0.5, 1.45, 1.45, 2.4, 3.6, 3.6, 3.6, 2.5],
+gs = GridSpec(20, NCOLS, figure=fig, height_ratios=[1.15, 1, 1, 1, 1.15, 1.15, 1.9, 1.25, 1.25, 1.25, 1.25, 1.45, 0.5, 1.45, 1.45, 2.4, 3.6, 3.6, 3.6, 2.5],
               hspace=0.42, wspace=0.38, left=0.16, right=0.98, top=0.972, bottom=0.01)
+# Comparison rows follow the number of conditions; shared diagnostics retain three panels.
+aux_grids = {row: gs[row, :].subgridspec(1, 3, wspace=.38) for row in (11, 13, 14, 19)} if NCOLS != 3 else {}
+def aux_cell(row, col):
+    return aux_grids[row][0, col] if row in aux_grids else gs[row, col]
 fig.text(0.01, 0.992, os.environ.get("PLOT_TITLE") or f"Feed algorithm comparison  |  {NETNAME} start network, {CFGNAME} + For You hop term (λ=0.5), {NSEED} seeds, converged window = last {CONV:,} steps",
          fontsize=14, ha="left")
 
@@ -144,7 +150,7 @@ for j, (f, lab) in enumerate(FEEDS):
     # A ------------------------------------------------------------------------------------------------
     ax = fig.add_subplot(gs[0, j]); rows = [mix(R, (lo, hi)) for lo, hi, _ in FB]
     bars(ax, [x[0] for x in rows], [f"{l}\n{x[1]:.1f}% of pop. (final)" for (_, _, l), x in zip(FB, rows)]); ax.set_title(lab, fontsize=12)
-    if j == 2: rowlegend(ax, 1.13)
+    if j == NCOLS - 1: rowlegend(ax, 1.13)
     if j == 0: ax.text(-0.62, 1.42, f"A  Action mix by follower group (executed actions, last {CONV:,} steps only = converged window)\nhatched = gated likes (post out of range, nothing happened; in brackets)\n% of pop. = share of agents in the group at the final snapshot (step 20,000), specific to each feed", transform=ax.transAxes, **HEAD)
     # B ------------------------------------------------------------------------------------------------
     for i, (nm, rng, lo, hi) in enumerate(XB):
@@ -152,7 +158,7 @@ for j, (f, lab) in enumerate(FEEDS):
         bars(ax, [x[0] for x in rows], [f"{l}\n{x[1]:.1f}%" for (_, _, l), x in zip(FB, rows)])
         if j == 0: ax.set_ylabel(f"{nm}\n{rng}", fontsize=9, rotation=0, labelpad=88, va="center")
         if i == 0 and j == 0: ax.text(-0.62, 1.15, f"B  Action mix by |X| group × follower group, executed actions in the last {CONV:,} steps only (the converged window)", transform=ax.transAxes, **HEAD)
-        if j == 2: rowlegend(ax, 1.02)
+        if j == NCOLS - 1: rowlegend(ax, 1.02)
         if i == 2: ax.set_xlabel("Action share (%)", fontsize=8)
     # B2 -----------------------------------------------------------------------------------------------
     for row, (col, ttl) in enumerate([("identityFit", "Raw identity fit" if RAW_FIT else "Identity fit − expected"), ("recognition", "Recognition")]):
@@ -279,7 +285,8 @@ def ae5_hist(axa, axb, sel, label_n=False):
 
 YA = "P(S): share of agents in the bin\n(bin width 0.175 nats)"; YB = "P(S): share of agents in the bin\n(bin width 0.077 bits)"
 # pooled
-axa = fig.add_subplot(gs[11, 0]); axb = fig.add_subplot(gs[11, 1]); axc = fig.add_subplot(gs[11, 2]); axc.axis("off")
+axa = fig.add_subplot(aux_cell(11, 0)); axb = fig.add_subplot(aux_cell(11, 1)); axc = fig.add_subplot(aux_cell(11, 2)); axc.axis("off")
+pooled_attention_axes = [axa, axb]
 ae5_hist(axa, axb, lambda xx: np.ones(len(xx), bool)); axa.set_ylabel(YA, fontsize=8); axb.set_ylabel(YB, fontsize=8)
 axa.set_title("all agents (nats)", fontsize=9, pad=3); axb.set_title("all agents (bits)", fontsize=9, pad=3)
 axa.text(-0.3, 1.2, "AE5  Probability distribution P(S) of the breadth of user attention (entropy S); agents pooled over seeds", transform=axa.transAxes, **HEAD)
@@ -287,16 +294,18 @@ axc.text(0, 0.9, "f(i) = share of an agent's likes + reshares\n(last 5,000 steps
 # split by the agent's own |X| group
 axh = fig.add_subplot(gs[12, 0]); axh.axis("off")
 axh.text(-0.3, 0.15, "AE5 (split)  P(S) by the agent's own |X| group (Neutral / Moderate / Extreme, cut-offs in the panel titles)\ntop row: S over authors (nats); bottom row: S over the authors' opinion classes (bits)", transform=axh.transAxes, **HEAD)
+split_attention_axes = {13: [], 14: []}
 for k, (nm, rng, lo, hi) in enumerate(XB):
-    axa = fig.add_subplot(gs[13, k]); axb = fig.add_subplot(gs[14, k])
+    axa = fig.add_subplot(aux_cell(13, k)); axb = fig.add_subplot(aux_cell(14, k))
+    split_attention_axes[13].append(axa); split_attention_axes[14].append(axb)
     ae5_hist(axa, axb, lambda xx, lo=lo, hi=hi: (xx >= lo) & (xx < hi))
     axa.set_title(f"{nm} agents  ({rng})", fontsize=10, pad=4)
     if k == 0: axa.set_ylabel(YA, fontsize=8); axb.set_ylabel(YB, fontsize=8)
 for ra in (13, 14):
-    axs = [a for a in fig.axes if a.get_subplotspec().rowspan.start == ra]
+    axs = split_attention_axes[ra]
     y1 = max(a.get_ylim()[1] for a in axs)
     for a in axs: a.set_ylim(0, y1 * 1.35)
-for a in [a for a in fig.axes if a.get_subplotspec().rowspan.start == 11 and a.axison]: a.set_ylim(0, a.get_ylim()[1] * 1.35)   # headroom so the legend clears the peak
+for a in pooled_attention_axes: a.set_ylim(0, a.get_ylim()[1] * 1.35)   # headroom so the legend clears the peak
 
 # C: networks -----------------------------------------------------------------------------------------------
 r0 = D["chrono"][0]; nodes = list(r0["s"].index); xmap = r0["s"].intrinsicOpinion.to_dict()
@@ -337,10 +346,14 @@ for j, (f, lab) in enumerate(FEEDS):
     if j == 0: ax.text(-0.1, 1.12, f"R  Repost network of the converged window (last {CONV:,} steps; resharer — author of the reshared post; colour = X, size = reshares received)", transform=ax.transAxes, **HEAD)
 
 # D-F -----------------------------------------------------------------------------------------------------
-ax1 = fig.add_subplot(gs[19, 0]); ax2 = fig.add_subplot(gs[19, 1]); ax3 = fig.add_subplot(gs[19, 2]); ax3.axis("off")
-t0 = np.sort(D["chrono"][0]["s0"].followerCount.values)[::-1]; ax1.loglog(np.arange(1, len(t0) + 1) / len(t0), np.maximum(t0, .5), color="#aaaaaa", ls="--", label="initial")
+ax1 = fig.add_subplot(aux_cell(19, 0)); ax2 = fig.add_subplot(aux_cell(19, 1)); ax3 = fig.add_subplot(aux_cell(19, 2)); ax3.axis("off")
+if not EXPLICIT_RUNS:
+    t0 = np.sort(D["chrono"][0]["s0"].followerCount.values)[::-1]; ax1.loglog(np.arange(1, len(t0) + 1) / len(t0), np.maximum(t0, .5), color="#aaaaaa", ls="--", label="initial")
 table = []
 for f, lab in FEEDS:
+    if EXPLICIT_RUNS:
+        initial = np.mean([np.sort(r["s0"].followerCount.values)[::-1] for r in D[f]], axis=0)
+        ax1.loglog(np.arange(1, len(initial)+1)/len(initial), np.maximum(initial,.5), color=FCOL[f], ls="--", lw=1, alpha=.7, label=lab+" initial")
     for r in D[f]:
         d_ = np.sort(r["s"].followerCount.values)[::-1]; ax1.loglog(np.arange(1, len(d_) + 1) / len(d_), np.maximum(d_, .5), color=FCOL[f], alpha=.35, lw=1)
     d_ = np.mean([np.sort(r["s"].followerCount.values)[::-1] for r in D[f]], axis=0)
@@ -352,11 +365,12 @@ for f, lab in FEEDS:
         xi = r["s"].intrinsicOpinion; d2 = ((xi.loc[r["ef"].follower].values - xi.loc[r["ef"].followee].values) ** 2).mean()
         return d2, d2 / (2 * xi.var(ddof=0))
     dg = np.mean([_edge_sq(r) for r in D[f]], axis=0)
-    table.append([lab.split(":")[0] if COLS else lab.replace(" 100%", ""), f"{asr:.2f}", f"{dg[0]:.2f}", f"{dg[1]:.2f}", f"{dx.mean():.2f}", f"{np.mean([r['s'].followerCount.max() for r in D[f]]):.0f}", f"{np.mean([gini(r['s'].followerCount) for r in D[f]]):.2f}",
+    summary_label = {"HK-shuffled":"HK", "Random (ER)":"Random", "DC-SBM":"SBM"}.get(lab, lab.split(":")[0]) if COLS else lab.replace(" 100%", "")
+    table.append([summary_label, f"{asr:.2f}", f"{dg[0]:.2f}", f"{dg[1]:.2f}", f"{dx.mean():.2f}", f"{np.mean([r['s'].followerCount.max() for r in D[f]]):.0f}", f"{np.mean([gini(r['s'].followerCount) for r in D[f]]):.2f}",
                   f"{np.mean([(r['s'].followerCount - r['s0'].followerCount.loc[r['s'].index]).abs().mean() for r in D[f]]):.1f}"])
 ax1.set_xlabel("rank / N", fontsize=8); ax1.set_ylabel("followers (in-degree)", fontsize=8); ax1.legend(fontsize=7); ax1.set_title("D  In-degree by rank (bold = seed mean)", fontsize=10)
 ax2.set_xlabel("|X_follower − X_followee| over follow edges", fontsize=8); ax2.set_ylabel("density", fontsize=8); ax2.legend(fontsize=7); ax2.set_title("E  Follow-edge opinion distance", fontsize=10)
-tb = ax3.table(cellText=table, colLabels=["feed", "X-assort.\n(r)", "edge\ndisagr.", "norm.\ndisagr.", "mean\n|Δx|", "max\nin-deg", "in-deg\nGini", "mean |Δ|\nin-deg\nvs t0"], loc="center", cellLoc="center")
+tb = ax3.table(cellText=table, colLabels=["condition" if EXPLICIT_RUNS else "feed", "X-assort.\n(r)", "edge\ndisagr.", "norm.\ndisagr.", "mean\n|Δx|", "max\nin-deg", "in-deg\nGini", "mean |Δ|\nin-deg\nvs t0"], loc="center", cellLoc="center")
 tb.auto_set_font_size(False); tb.set_fontsize(6.5); tb.scale(0.95, 3.0); ax3.set_title("F  Follow-network summary (seed mean, final)", fontsize=10)
 ax3.text(-0.05, 0.02, "X-assort. = Pearson correlation of X over follow edges\n(follower, followee); 1 = followers share their followee's X, 0 = unrelated.\n"
          "edge disagr. = mean over follow edges of (X_follower − X_followee)².\n"
@@ -365,7 +379,7 @@ ax3.text(-0.05, 0.02, "X-assort. = Pearson correlation of X over follow edges\n(
 # the three feed columns of one row share the same axis ranges (AE1 lifetime, AE2 reactions received, AE3 entropy)
 for row, both in ((7, True), (8, True), (9, False)):
     axs = [a for a in fig.axes if a.get_subplotspec().rowspan.start == row and a.get_subplotspec().colspan.start in (0, 1, 2) and a.axison]
-    if len(axs) == 3:
+    if len(axs) == NCOLS:
         y0 = min(a.get_ylim()[0] for a in axs); y1 = max(a.get_ylim()[1] for a in axs)
         for a in axs: a.set_ylim(y0, y1)
         if both:
@@ -373,7 +387,12 @@ for row, both in ((7, True), (8, True), (9, False)):
             for a in axs: a.set_xlim(x0, x1)
 if EXPLICIT_RUNS:
     for text in fig.findobj(plt.Text):
-        text.set_text(text.get_text().replace("converged window", "final window").replace("at the final snapshot (step 20,000), specific to each feed", f"at step {int(r0['steps']):,}, specific to each network").replace("per feed", "per network"))
+        text.set_text(text.get_text().replace("converged window", "final window").replace("executed actions", "action choices").replace("at the final snapshot (step 20,000), specific to each feed", f"at step {int(r0['steps']):,}, specific to each network").replace("per feed", "per network"))
+        # Wider condition panels need smaller offsets to keep row headings on the canvas.
+        if NCOLS != 3 and text.axes is not None and text.get_transform() == text.axes.transAxes:
+            tx, ty = text.get_position()
+            if tx < 0:
+                text.set_position((tx * NCOLS / 3, ty))
 plt.savefig(sys.argv[1], dpi=200)
 if os.environ.get("PLOT_EXPORT_PREFIX"):
     from matplotlib.transforms import Bbox

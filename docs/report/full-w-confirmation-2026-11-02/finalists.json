@@ -1,0 +1,141 @@
+[
+  {
+    "network": "hkshuf",
+    "point_index": 0,
+    "params": {
+      "beta_h": 9.83296610087062,
+      "like_max_dist": 0.14841033384664115,
+      "q_eta": 0.1458494716286002,
+      "q_tau": 0.07123626336146736,
+      "q_eps": 0.037411820236218696,
+      "q_init": 6.3377506642422485,
+      "rec_fraction": 0.2145420530369873,
+      "cost_post": 0.4507032585130207,
+      "cost_reshare": 2.0,
+      "cost_rewire": 2.085988707365788,
+      "recog_mix": 0.0560972979758969,
+      "recog_lambda": 4.444023114643327,
+      "dead_after": 400,
+      "access_prob": 0.03882055915467243,
+      "feed_capacity": 40,
+      "fy_beta": 3.0154292615768035,
+      "start_deg": 30,
+      "feed_u": 0.7735124920171087,
+      "feed_v": 0.5187434545505949
+    },
+    "origin": {
+      "source": "bo",
+      "point_index": 3
+    },
+    "selection_rule": "largest exclusive hypervolume contribution within network, fixed pilot reference",
+    "selection_seed_count": 3,
+    "selection_seed_ids": [
+      710000,
+      710001,
+      710002
+    ],
+    "selection_logW": 1.2444409220591457,
+    "selection_G": 0.6790528729147032,
+    "selection_Q": 0.4456278099632723,
+    "exclusive_hypervolume_contribution": 1.585376963622874,
+    "selection_ratios": [
+      1.3792730869963847,
+      1.0602205405451073,
+      1.0866217551446469,
+      1.0
+    ]
+  },
+  {
+    "network": "random",
+    "point_index": 1,
+    "params": {
+      "beta_h": 10.181511204689741,
+      "like_max_dist": 0.1185913234949112,
+      "q_eta": 0.1390458176891641,
+      "q_tau": 0.05739411296632909,
+      "q_eps": 0.05992254580746229,
+      "q_init": 6.048323232680559,
+      "rec_fraction": 0.27299713250249624,
+      "cost_post": 0.5158543437719345,
+      "cost_reshare": 1.9874133113771677,
+      "cost_rewire": 2.4835310764610767,
+      "recog_mix": 0.002189410850405693,
+      "recog_lambda": 4.64224617274857,
+      "dead_after": 322,
+      "access_prob": 0.03819701519983244,
+      "feed_capacity": 39,
+      "fy_beta": 2.1762290969491005,
+      "start_deg": 32,
+      "feed_u": 0.7513874191790819,
+      "feed_v": 0.5166004737839103
+    },
+    "origin": {
+      "source": "sobol",
+      "point_index": 105,
+      "example_job": "results/mobo_sobol_20261030/jobs/936b082db2079f71.json"
+    },
+    "selection_rule": "largest exclusive hypervolume contribution within network, fixed pilot reference",
+    "selection_seed_count": 3,
+    "selection_seed_ids": [
+      700000,
+      700001,
+      700002
+    ],
+    "selection_logW": 1.0203212819615146,
+    "selection_G": 0.6185052184761539,
+    "selection_Q": 0.4524848107773525,
+    "exclusive_hypervolume_contribution": 1.9552711579071698,
+    "selection_ratios": [
+      1.2331615489542271,
+      1.0109521974592355,
+      0.9231416819804311,
+      1.0
+    ]
+  },
+  {
+    "network": "dcsbm",
+    "point_index": 2,
+    "params": {
+      "beta_h": 11.691996078348058,
+      "like_max_dist": 1.865843970237116,
+      "q_eta": 0.22723790615373554,
+      "q_tau": 0.045402702167866515,
+      "q_eps": 0.0,
+      "q_init": 5.7030332789901825,
+      "rec_fraction": 0.23956817248325868,
+      "cost_post": 0.7972006765590863,
+      "cost_reshare": 0.659126425248574,
+      "cost_rewire": 3.9366436070991098,
+      "recog_mix": 0.6054460693512835,
+      "recog_lambda": 2.8234437585729983,
+      "dead_after": 366,
+      "access_prob": 0.29439502980089344,
+      "feed_capacity": 36,
+      "fy_beta": 14.612463022202322,
+      "start_deg": 42,
+      "feed_u": 0.7208399898005085,
+      "feed_v": 0.284204268940601
+    },
+    "origin": {
+      "source": "bo",
+      "point_index": 3
+    },
+    "selection_rule": "largest exclusive hypervolume contribution within network, fixed pilot reference",
+    "selection_seed_count": 3,
+    "selection_seed_ids": [
+      710000,
+      710001,
+      710002
+    ],
+    "selection_logW": 1.0068159672057584,
+    "selection_G": 0.6845853524330369,
+    "selection_Q": 0.464360063670702,
+    "exclusive_hypervolume_contribution": 16.021371246206037,
+    "selection_ratios": [
+      1.3674124648866082,
+      1.2487730052764923,
+      0.9703529575750419,
+      1.0
+    ]
+  }
+]

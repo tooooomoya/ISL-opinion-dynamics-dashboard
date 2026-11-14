@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "planned": 50,
+  "successful": 50,
+  "reused": 10,
+  "new_successful": 40,
+  "pending": 0,
+  "failed": 0,
+  "calibration_valid": 50,
+  "updated": 1794489433.857405
+}

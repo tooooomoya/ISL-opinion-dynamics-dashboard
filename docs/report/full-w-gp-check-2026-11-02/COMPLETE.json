@@ -1,0 +1,5 @@
+{
+  "status": "complete",
+  "models": 6,
+  "note": "Predictive comparison only. Seed-level noise is inferred, not supplied as fixed variance. Same folds used for both variants; no independent model-selection test set."
+}

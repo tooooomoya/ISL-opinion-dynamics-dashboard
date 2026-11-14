@@ -1,0 +1,28 @@
+{
+  "dcsbm":{
+    "seed":740004.5,
+    "tie_fraction":0.0,
+    "q":0.4386264995,
+    "greedy_Post":0.0433,
+    "observed_Post":0.0475611827,
+    "greedy_Like":0.887,
+    "observed_Like":0.871101865,
+    "greedy_Repost":0.0687,
+    "observed_Repost":0.0772956468,
+    "greedy_Rewire":0.001,
+    "observed_Rewire":0.0040413054
+  },
+  "hkshuf":{
+    "seed":740004.5,
+    "tie_fraction":0.0001,
+    "q":0.3910254049,
+    "greedy_Post":0.0,
+    "observed_Post":0.0127381058,
+    "greedy_Like":0.842,
+    "observed_Like":0.7573108473,
+    "greedy_Repost":0.1549,
+    "observed_Repost":0.1938682357,
+    "greedy_Rewire":0.003,
+    "observed_Rewire":0.0360828112
+  }
+}
